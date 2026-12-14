@@ -6,11 +6,22 @@
 @media(max-width:650px){header{font-size:23px;-webkit-text-stroke:4px #11162e;top:4%}header small{font-size:10px;margin-left:0;letter-spacing:0}#status{left:auto;right:2.4%;transform:none;top:calc(3.6% + 44px);padding:5px 8px;font-size:11px}#time{font-size:16px}#controls{gap:4px}#controls button{width:34px;height:34px;border-radius:10px}svg{width:18px}}
 @media(min-width:651px){#status{left:auto;right:calc(2.4% + 120px);transform:none;padding:6px 16px;top:3.6%}#time{font-size:24px}#bar{margin-top:3px;height:4px}}
 @media(max-height:540px){#tip{bottom:1%;font-size:12px;padding:4px 8px}header{font-size:25px}}
+
+#controls button,#status,#tip,#modal section{background:#523d66;border:3px solid #fff6e8;box-shadow:0 4px #8f6179;border-radius:28px}
+header{color:#fff7eb;-webkit-text-stroke-color:#55324c;text-shadow:0 6px #55324c,0 10px #f17b86}
+header small,kbd,#you{border-radius:20px}
+#target,#punch{position:absolute;transform:translate(-50%,-100%);background:#fff9e7;border:3px solid #713957;color:#713957;padding:4px 11px;box-shadow:0 4px #713957;border-radius:25px;white-space:nowrap;font-size:14px}
+#target{pointer-events:none}
+#punch{left:50%;bottom:18%;padding:12px 22px;font-size:18px}
+#punch div{position:relative;background:linear-gradient(90deg,#ff8592 30.5%,#43dca4 30.5% 69.5%,#ff8592 69.5%);width:200px;height:16px;margin:7px;border-radius:15px}
+#needle{position:absolute;top:-5px;width:6px;height:26px;background:#43314e;border-radius:8px;transform:translateX(-50%)}
+#modal section{width:min(420px,92vw)}#tip{max-width:98vw}#goal{white-space:normal}
+@media(max-width:900px){#tip span{display:none}}
 </style>
 <header>準時<b>走人!</b><small id="level"></small></header>
 <div id="status"><div id="time">17:30:00</div><div id="bar"><div id="fill"></div></div></div>
 <div id="controls"><button id="sound" aria-label="音效"><svg viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2z"/><path id="waves" stroke="white" stroke-width="2" fill="none" d="M15 8q4 4 0 8M18 4q8 8 0 16"/></svg></button><button id="pause" aria-label="暫停"><svg viewBox="0 0 24 24"><path d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg></button></div>
 <div id="you">你</div><div id="tip"><span><kbd>W A S D</kbd>移動</span><span><kbd>SPACE</kbd><strong id="skill">衝刺</strong></span><b id="goal">避開紅光，衝入𨋢！</b></div>
 <div id="touch"><div id="stick"><div id="nub"></div></div><button id="dash">衝刺</button></div>
-<div id="modal" hidden><section><b id="label"></b><h1 id="title"></h1><p id="msg"></p><button id="action"></button><button id="retry">重玩今關</button></section></div>
-<script src="game.js"></script></html>
+<div id="target" hidden></div><button id="punch" hidden><div><i id="needle"></i></div>打卡！</button><div id="modal"  hidden><section><b id="label"></b><h1 id="title"></h1><p id="msg"></p><button id="action"></button><button id="retry">重玩今關</button></section></div>
+<script src="game.js?v=2"></script></html>
