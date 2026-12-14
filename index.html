@@ -17,6 +17,14 @@ header small,kbd,#you{border-radius:20px}
 #needle{position:absolute;top:-5px;width:6px;height:26px;background:#43314e;border-radius:8px;transform:translateX(-50%)}
 #modal section{width:min(420px,92vw)}#tip{max-width:98vw}#goal{white-space:normal}
 @media(max-width:900px){#tip span{display:none}}
+
+header{transform:none;font-size:clamp(22px,3.1vw,52px);letter-spacing:0;color:white;-webkit-text-stroke:0;text-shadow:0 2px 8px #0b1529;background:#111f30e8;border-left:5px solid #eda932;padding:8px 14px}
+header small{background:none;color:#efbf78;margin:6px 0 0;padding:0;box-shadow:none}
+#controls button,#status,#tip,#modal section,#target,#you,#punch,kbd{border-radius:5px;box-shadow:0 3px 9px #07132644;border:1px solid #ffffff40}
+#controls button,#status,#tip,#modal section,#target,#punch{background:#102233ed;color:white}
+#target{border-left:3px solid #ffbc42;font-size:13px}
+#you{font-size:12px;padding:1px 7px}
+@media(max-width:650px){header{font-size:17px;padding:5px 7px}}
 </style>
 <header>準時<b>走人!</b><small id="level"></small></header>
 <div id="status"><div id="time">17:30:00</div><div id="bar"><div id="fill"></div></div></div>
@@ -24,4 +32,4 @@ header small,kbd,#you{border-radius:20px}
 <div id="you">你</div><div id="tip"><span><kbd>W A S D</kbd>移動</span><span><kbd>SPACE</kbd><strong id="skill">衝刺</strong></span><b id="goal">避開紅光，衝入𨋢！</b></div>
 <div id="touch"><div id="stick"><div id="nub"></div></div><button id="dash">衝刺</button></div>
 <div id="target" hidden></div><button id="punch" hidden><div><i id="needle"></i></div>打卡！</button><div id="modal"  hidden><section><b id="label"></b><h1 id="title"></h1><p id="msg"></p><button id="action"></button><button id="retry">重玩今關</button></section></div>
-<script src="game.js?v=2"></script></html>
+<script src="game.js?v=3"></script></html>
